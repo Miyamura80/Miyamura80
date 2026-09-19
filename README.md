@@ -11,7 +11,7 @@
 
 ## About me
 
-- 🏗️ Deterministic AI Security at [edison.watch](https://edison.watch) | AI Security Blog: [edisonwatch.substack.com](https://edisonwatch.substack.com)
+- 🏗️ Agent Access Managament [sealgate.ai](https://sealgate.ai) | AI Security Blog: [edisonwatch.substack.com](https://edisonwatch.substack.com)
 - 📰 Newsletter: [eito.substack.com](https://eito.substack.com)
 - 🎓 Alum Oxford Computer Science
 - 🤖 prev. self-driving infra @ wayve.ai
