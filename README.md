@@ -21,7 +21,8 @@
 ## 💎 Most interesting work
 
 - [GPU-EVM](https://github.com/Edison-Watch/GPU-EVM) | [Announcement post](https://x.com/Eito_Miyamura/status/1782381921538109617?s=20): World's fastest implementation of VM by 200x, through execution via parallelisation across 10,000 cores of GPU instead of 32 cores of CPU 
-- [desktest CLI](https://github.com/Edison-Watch/desktest): "Playwright for desktop apps": Prompt what to test → agent tests your app E2E in a Docker container → review trajectory, if happy, codify trajectory into deterministic scripts for CI
+- [DaySurface](https://github.com/Miyamura80/DaySurface): The best way to manage emails with agents
+→ review trajectory, if happy, codify trajectory into deterministic scripts for CI
 - [OpenEdison](https://x.com/Eito_Miyamura/status/1973420565810888810?s=20): Deterministic data exfiltration prevention of AI agents exfiltrating data
 - Hackbot (TBA): Automated hacking of smart contracts, distributed systems for vulnerability validation
 
@@ -30,6 +31,7 @@
 - [🧢Bluetooth Cap](https://github.com/Miyamura80/Bluetooth-Cap): A Python CLI for controlling a BLE LED matrix cap 
 - [🎙🔒ZKMicrophone](https://github.com/Miyamura80/ZKMicrophone): Trusted audio in the age of deepfakes; ZK-SNARK-attested microphone to prove authenticity and privacy.
 - [Unhinged](https://github.com/Miyamura80/Unhinged): Prompt your partner preference - automated swiping machine
+- [desktest CLI](https://github.com/Edison-Watch/desktest): "Playwright for desktop apps": Prompt what to test → agent tests your app E2E in a Docker container 
 
 ### 🗜️ Agent-ready Templates
 - [Python Template](https://github.com/Miyamura80/Python-Template): DB, Unified Auth, Payments, Docs, batteries included.
