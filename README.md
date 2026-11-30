@@ -20,9 +20,9 @@
 
 ## 💎 Most interesting work
 
+- [actuatorlist.com](https://github.com/Miyamura80/actuatorlist): Independent analysis of actuators, supply chains, stats for robotics
 - [GPU-EVM](https://github.com/Edison-Watch/GPU-EVM) | [Announcement post](https://x.com/Eito_Miyamura/status/1782381921538109617?s=20): World's fastest implementation of VM by 200x, through execution via parallelisation across 10,000 cores of GPU instead of 32 cores of CPU 
 - [DaySurface](https://github.com/Miyamura80/DaySurface): The best way to manage emails with agents
-→ review trajectory, if happy, codify trajectory into deterministic scripts for CI
 - [OpenEdison](https://x.com/Eito_Miyamura/status/1973420565810888810?s=20): Deterministic data exfiltration prevention of AI agents exfiltrating data
 - Hackbot (TBA): Automated hacking of smart contracts, distributed systems for vulnerability validation
 
